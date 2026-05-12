@@ -169,10 +169,9 @@ User Question:
 
 st.set_page_config(
     page_title="YouTube RAG",
-    page_icon="🎬"
 )
 
-st.title("🎬 YouTube Video Q&A")
+st.title("YouTube Video Q&A")
 
 st.caption(
     "Ask anything about any YouTube video — powered by RAG."
@@ -234,7 +233,7 @@ if load_btn:
             st.session_state.loaded_url = video_url
 
             st.sidebar.success(
-                "Ready! Ask your questions ⬇️"
+                "Ready! Ask your questions"
             )
 
         except Exception as e:
@@ -295,5 +294,5 @@ if st.session_state.chain:
 else:
 
     st.info(
-        "👈 Paste a YouTube URL in the sidebar and hit Load Video to get started."
+        "Paste a YouTube URL in the sidebar and hit Load Video to get started."
     )
